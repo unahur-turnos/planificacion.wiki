@@ -1,6 +1,6 @@
 ## Minutas de reunión
 
-[09/12/2020 - Presentación de proyecto](Minuta-09-12-2020)
+* 09/12/2020 - [Presentación del proyecto a stakeholders](Minuta-09-12-2020)
 
 ## Documentación
 
