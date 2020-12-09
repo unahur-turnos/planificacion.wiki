@@ -1,3 +1,3 @@
 # Minutas de reunión
 
-[Minuta-09-12-2020](Minuta-09-12-2020)
+[09/12/2020 - Presentación de proyecto](Minuta-09-12-2020)
