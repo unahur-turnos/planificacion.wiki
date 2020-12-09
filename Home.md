@@ -4,8 +4,6 @@
 
 ## Documentación
 
-[Bocetos de pantallas - en Figma](https://figma.com/file/EERBD84KZTeUrndMi3elTq/App_protocolo?node-id=102%3A441)
+Bocetos de pantallas: [Figma](https://figma.com/file/EERBD84KZTeUrndMi3elTq/App_protocolo?node-id=102%3A441) / [PDF](https://github.com/unahur-covid/planificacion/raw/master/Flujo%20App%20Protocolo.pdf)
 
-[Bocetos de pantallas - en PDF](https://github.com/unahur-covid/planificacion/raw/master/Flujo%20App%20Protocolo.pdf)
-
-[Diagrama entidad relación - en Lucidchart](https://lucid.app/lucidchart/invitations/accept/26389b5d-74a0-4dc7-8699-2778fd26689a)
+Diagrama entidad relación: [Lucidchart](https://lucid.app/lucidchart/invitations/accept/26389b5d-74a0-4dc7-8699-2778fd26689a)
