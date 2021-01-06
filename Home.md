@@ -1,6 +1,7 @@
 ## Minutas de reunión
 
 * 09/12/2020 - [Presentación del proyecto a stakeholders](Minuta-09-12-2020)
+* 06/01/2020 - [Sprint 1](Minuta-06-01-2021)
 
 ## Documentación
 
