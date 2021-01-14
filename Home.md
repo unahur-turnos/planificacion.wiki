@@ -2,6 +2,7 @@
 
 * 09/12/2020 - [Presentación del proyecto a stakeholders](Minuta-09-12-2020)
 * 06/01/2021 - [Sprint 1](Minuta-06-01-2021)
+* 13/01/2021 - [Sprint 2](Minuta-13-01-2021)
 
 ## Documentación
 
